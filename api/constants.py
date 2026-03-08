@@ -1,0 +1,13 @@
+PI = "3.1415926536"
+EULER_CONSTANT = "2.7182818284"
+GOLDEN_RATIO = "1.6180339887498948482"
+OMEGA_CONSTANT = "0.5671432904"
+BERNSTEIN_CONSTANT = "0.2801694990"
+
+constants_map = {
+    "pi": PI,
+    "euler-constant": EULER_CONSTANT,
+    "golden-ratio": GOLDEN_RATIO,
+    "omega-constant": OMEGA_CONSTANT,
+    "bernstein-constant": BERNSTEIN_CONSTANT
+}
